@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:test.db
+    username: sa
+    password: sa
+
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        query:
+          fail_on_pagination_over_collection_fetch: true
+
+logging:
+  level:
+    org.hibernate.orm.jdbc.bind: TRACE
